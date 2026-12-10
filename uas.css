@@ -1,0 +1,51 @@
+.card{background:var(--white);border:2px solid var(--black);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;text-align:left;font:inherit;color:inherit;padding:0;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--gold-light)}
+.card .ph{aspect-ratio:4/3;position:relative;background:var(--yellow-soft);border-bottom:2px solid var(--black)}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:12px;left:12px;font-weight:700;font-size:.78rem;padding:5px 12px;border-radius:99px;border:2px solid var(--black);background:var(--white)}
+.badge.hilang{background:#ffd9c2}.badge.ditemukan{background:#c9f3d5}
+.badge.done{left:auto;right:12px;background:var(--black);color:var(--yellow)}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-family:var(--head);font-size:1.15rem;line-height:1.2}
+.meta{font-size:.84rem;color:var(--grey)}
+.cat{align-self:flex-start;font-size:.75rem;font-weight:600;background:var(--yellow-soft);border:1px solid var(--gold-light);color:#6b4e00;border-radius:99px;padding:2px 10px}
+.empty{grid-column:1/-1;text-align:center;padding:48px 20px;border:2px dashed var(--gold-light);border-radius:22px;background:var(--white)}
+.empty b{font-family:var(--head);font-size:1.3rem;display:block;margin-bottom:6px}
+
+/* form */
+.formbox{background:var(--white);border:2px solid var(--black);border-radius:28px;padding:clamp(20px,4vw,40px);box-shadow:8px 8px 0 var(--yellow);margin-top:24px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+.seg label{cursor:pointer}
+.seg input{position:absolute;opacity:0}
+.seg span{display:block;text-align:center;font-weight:700;padding:14px;border:2px solid var(--black);border-radius:16px;background:var(--cream)}
+.seg input:checked+span{background:var(--yellow);box-shadow:3px 3px 0 var(--black)}
+.seg input:focus-visible+span{outline:3px solid var(--black);outline-offset:2px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fgrid .full{grid-column:1/-1}
+@media(max-width:640px){.fgrid{grid-template-columns:1fr}}
+.f label.l{display:block;font-weight:600;font-size:.88rem;margin-bottom:6px}
+.f small{color:var(--grey);font-size:.78rem}
+.preview{margin-top:10px;max-height:160px;border-radius:14px;border:2px solid var(--black);display:none}
+.err{color:#b91c1c;font-size:.82rem;margin-top:4px;min-height:1em}
+
+/* modal */
+dialog{border:2px solid var(--black);border-radius:26px;padding:0;max-width:560px;width:calc(100% - 28px);background:var(--white);color:var(--black);overflow:hidden}
+dialog::backdrop{background:rgba(26,26,26,.55)}
+dialog .ph{aspect-ratio:16/10;background:var(--yellow-soft);border-bottom:2px solid var(--black);position:relative}
+dialog .ph img{width:100%;height:100%;object-fit:cover;display:block}
+dialog .in{padding:22px 24px 24px}
+dialog h3{font-family:var(--head);font-size:1.6rem;line-height:1.15;margin:8px 0 12px}
+dl{display:grid;grid-template-columns:96px 1fr;gap:8px 12px;font-size:.92rem;margin-bottom:18px}
+dt{color:var(--grey);font-weight:500}dd{font-weight:600}
+dd.desc{font-weight:400}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.x{position:absolute;top:12px;right:12px;z-index:2;width:38px;height:38px;border-radius:50%;border:2px solid var(--black);background:var(--white);font-size:1.1rem;cursor:pointer;font-weight:700}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--black);color:var(--yellow);padding:12px 22px;border-radius:99px;font-weight:600;transition:transform .3s;z-index:50;max-width:90%}
+.toast.show{transform:translate(-50%,0)}
+footer{margin-top:72px;background:var(--black);color:#e9e2c0;padding:36px 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{color:var(--yellow);font-family:var(--head);font-size:1.2rem}
+footer em{color:var(--gold-light);font-style:normal}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:520px){.nav nav a:not(.cta){display:none}}
